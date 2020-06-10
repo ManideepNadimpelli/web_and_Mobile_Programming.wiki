@@ -1,7 +1,7 @@
 # Introduction
 Installed webstorm, created repository "web and mobile Programming", forked "angular" repository, created a branch, pull-request, and issue.
 
-## Westorm
+## Webstorm
 ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/ICP_1/Documentation/webstrome.PNG)
 
 ## Git repository
