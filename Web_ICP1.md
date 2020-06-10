@@ -17,4 +17,10 @@ Installed webstorm, created repository "web and mobile Programming", forked "ang
 
 ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/ICP_1/Documentation/Issue.PNG)
 
+* Also pushed all files and images from local to the remote repository.
 
+* Created an index.html file and executed that file.
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/ICP_1/Documentation/hello_world.PNG)
+
+# Conclusion
+By this ICP I got an idea in webstrom and Github.
