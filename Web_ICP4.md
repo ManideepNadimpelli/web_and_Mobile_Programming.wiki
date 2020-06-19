@@ -11,11 +11,12 @@ In this, I have changed the both HTML and CSS background image thorough fetching
 ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/ICP4/images/ICP4_1.2.png)
 
 ## Github User Finder:
-In this, I have used the Ajax calling for GET the response from the REST API. To see the JSON response I have used the postman app, PFB.
+In this, I have used the Ajax call to GET the response from the REST API. To see the JSON response I have used the postman app, PFB.
 ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/ICP4/images/ICP4_2.0.PNG)
-
+By analyzing the above data I have displayed a few data fields.
 ### Output
 ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/ICP4/images/ICP4_2.1.PNG)
 ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/ICP4/images/ICP4_2.2.PNG)
 
 # Conclusion
+I have learned how to use javaScript libraries.
