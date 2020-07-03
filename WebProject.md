@@ -36,3 +36,69 @@ Discussed the user info saved to Mongo DB. Communication, client, and server. Di
 M:3:00pm – 5:00pm; W:12:00pm - 1:30pm; R:3:00pm – 3:30pm + after class time discussions on different dates.
 
 * Working screens from the project through discussion in Zoom: (Insert Screenshots et al.)
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/1.png)
+
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/2.png)
+
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/3.png)
+
+* API Call:
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/weatherForcastAPIcall.PNG)
+
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/placeFinderAPICall.PNG)
+
+* Route:
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/route.PNG)
+
+* Routing:
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/routing.PNG)
+
+* Services:
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/service1.PNG)
+
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/service2.PNG)
+
+Output:<br>
+<strong>1. LogIn: </strong>
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/login.PNG)
+
+<strong>2. Registration: </strong>
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/registration.PNG)
+
+<strong>3. Dashboard: </strong>
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/Dashboard.PNG)
+
+<strong>4. Courses: </strong>
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/course%20registration.PNG)
+
+<strong>5. Project: </strong>
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/projets.PNG)
+
+<strong>6. Attendance: </strong>
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/attendance.PNG)
+
+<strong>7. User Profile: </strong>
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/UserProfile.PNG)
+
+<strong>8. Weather Forecast:: </strong>
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/WeatherForecast.PNG)
+
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/WeatherForecast_output.PNG)
+
+<strong>9. Logout: </strong>
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/logout.PNG)
+
+## GitHub Link: 
+https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/tree/master/WebProject
+<strong> Work Sharing Modules: </strong> (Refer to screenshots of Zoom)
+## References:
+* HTML Tutorial
+* Tutorialspoint
+* www.tutorialspoint.com/html/index.htm.
+* Node.js
+* www.w3schools.com
+* nodeJs/default.asp
+## Issues/Setbacks: 
+Database correction between the MEAN set up so the communication network was sound. Deciding on which APIs were applicable to our project. Database connectivity issues. Setting up said the connection with the project and fixing connections. 
+# Conclusions: 
+The ability to implement MEAN stack takes some effort between sourcing communication with the server, database, and backend connections while creating the student portal. Much of the process lies in creating an idea, implementing a sound design, and experimenting with what works and does not work. One instance was deciding between a banking application or student portal – we chose the latter. Problems like connection issues and management of resources arise and adapting new solutions or creating new ones is key to a successful project -i.e. can we use this API – does it meet the needs of the project? Dividing labor of who does what is no easy feat, and there were some problems with an assignment that we sorted out. Lastly, reaching a stopping point with a project. There isn’t really a perfect application as there are bugs or some UI fixes that can be made, but a reasonable application that is user friendly was the main goal of the project. 
