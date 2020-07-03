@@ -83,7 +83,7 @@ Output:<br>
 <strong>8. Weather Forecast:: </strong>
 ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/WeatherForecast.PNG)
 
-![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/WeatherForecast_output.PNG)
+<br> ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/WeatherForecast_output.PNG)
 
 <strong>9. Logout: </strong>
 ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/logout.PNG)
