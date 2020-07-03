@@ -90,7 +90,7 @@ Output:<br>
 
 ## GitHub Link: 
 https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/tree/master/WebProject
-<strong> Work Sharing Modules: </strong> (Refer to screenshots of Zoom)
+<br> <strong> Work Sharing Modules: </strong> (Refer to screenshots of Zoom)
 ## References:
 * HTML Tutorial
 * Tutorialspoint
@@ -99,6 +99,6 @@ https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/tree/master/Web
 * www.w3schools.com
 * nodeJs/default.asp
 ## Issues/Setbacks: 
-Database correction between the MEAN set up so the communication network was sound. Deciding on which APIs were applicable to our project. Database connectivity issues. Setting up said the connection with the project and fixing connections. 
+* Database correction between the MEAN set up so the communication network was sound. Deciding on which APIs were applicable to our project. Database connectivity issues. Setting up said the connection with the project and fixing connections. 
 # Conclusions: 
-The ability to implement MEAN stack takes some effort between sourcing communication with the server, database, and backend connections while creating the student portal. Much of the process lies in creating an idea, implementing a sound design, and experimenting with what works and does not work. One instance was deciding between a banking application or student portal – we chose the latter. Problems like connection issues and management of resources arise and adapting new solutions or creating new ones is key to a successful project -i.e. can we use this API – does it meet the needs of the project? Dividing labor of who does what is no easy feat, and there were some problems with an assignment that we sorted out. Lastly, reaching a stopping point with a project. There isn’t really a perfect application as there are bugs or some UI fixes that can be made, but a reasonable application that is user friendly was the main goal of the project. 
+* The ability to implement MEAN stack takes some effort between sourcing communication with the server, database, and backend connections while creating the student portal. Much of the process lies in creating an idea, implementing a sound design, and experimenting with what works and does not work. One instance was deciding between a banking application or student portal – we chose the latter. Problems like connection issues and management of resources arise and adapting new solutions or creating new ones is key to a successful project -i.e. can we use this API – does it meet the needs of the project? Dividing labor of who does what is no easy feat, and there were some problems with an assignment that we sorted out. Lastly, reaching a stopping point with a project. There isn’t really a perfect application as there are bugs or some UI fixes that can be made, but a reasonable application that is user friendly was the main goal of the project. 
