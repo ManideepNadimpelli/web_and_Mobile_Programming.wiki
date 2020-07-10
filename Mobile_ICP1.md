@@ -20,8 +20,9 @@ In the Android project, Code is written in XXXActivity.java in this we will writ
 <strong>Note:</strong> We will create n number of activity files for n pages.
 
 ## Output:
-* Login page
+
+* Login page <br>
 ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/Mobile_ICP1/images/5.PNG)
 
-* Home/Logout page
+* Home/Logout page <br>
 ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/Mobile_ICP1/images/6.PNG)
