@@ -13,8 +13,8 @@ I have used these values in the other activity pages.
 ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/Mobile_ICP2/images/3.PNG)
 
 ## Output
-* Home page
+* Home page <br>
 ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/Mobile_ICP2/images/4.PNG)
 
-* Order Summary/Logout page
+* Order Summary/Logout page <br>
 ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/Mobile_ICP2/images/6.PNG)
