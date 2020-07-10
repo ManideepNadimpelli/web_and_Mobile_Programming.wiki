@@ -24,5 +24,8 @@ In the Android project, Code is written in XXXActivity.java in this we will writ
 * Login page <br>
 ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/Mobile_ICP1/images/5.PNG)
 
+* It will pop out the message if the user enter wrong credentials.
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/Mobile_ICP1/images/7.PNG)
+
 * Home/Logout page <br>
 ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/Mobile_ICP1/images/6.PNG)
