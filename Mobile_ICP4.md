@@ -1,1 +1,42 @@
-Hello
+# Introduction
+In this, I have learned about the overview of the android project and how to use Location, Camera, storage, and recording in android.
+
+## Code Review
+In this project, I have created five pages for Home, Location, Camera,  Recoding, and storage. 
+* MainActivity.java here I have created buttons and redirecting to the particular activity.
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/Mobile_ICP4/images/IP_1.PNG)
+I have used these values in the other activity pages.
+
+* In activity_main.xml, I have created various buttons for display. 
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/Mobile_ICP4/images/IP_1.1.PNG)
+
+* Location Activity 
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/Mobile_ICP4/images/IP_2.PNG)
+
+*  activity_location.xml
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/Mobile_ICP4/images/IP_2.1.PNG)
+
+* Camera Activity 
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/Mobile_ICP4/images/IP_3.PNG)
+
+*  activity_camera.xml
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/Mobile_ICP4/images/IP_3.1.PNG)
+
+* Recording Activity 
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/Mobile_ICP4/images/IP_4.PNG)
+
+*  activity_recoder.xml
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/Mobile_ICP4/images/IP_4.1.PNG)
+
+* Storage Activity 
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/Mobile_ICP4/images/IP_5.PNG)
+
+*  activity_storage.xml
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/Mobile_ICP4/images/IP_5.1.PNG)
+
+## Output
+* Displaying all activites. <br>
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/Mobile_ICP4/images/OP_1.PNG)
+
+* User current location. <br>
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/Mobile_ICP4/images/OP_2.png)
