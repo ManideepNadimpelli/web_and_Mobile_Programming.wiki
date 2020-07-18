@@ -57,4 +57,4 @@ I have used these values in the other activity pages.
 ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/Mobile_ICP4/images/OP_5.PNG)
 
 * playing the audio. <br>
-![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/Mobile_ICP4/images/OP_5.1.PNG)
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/Mobile_ICP4/images/OP_5.1.png)
