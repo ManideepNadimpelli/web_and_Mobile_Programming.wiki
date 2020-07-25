@@ -20,12 +20,12 @@ I have used these values in the other activity pages.
 
 ## Output
 
-* . <br>
+* Here user can signup/register into the application. <br>
 ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/Mobile_ICP5/images/OP_6.png)
-* Recording the audio. <br>
+* Once the user is registered, he can log into the application. <br>
 ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/Mobile_ICP5/images/OP_7.png)
 
-* playing the audio. <br>
+* Logout. <br>
 ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/Mobile_ICP5/images/OP_9.png)
 
 # SQLite
