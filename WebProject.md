@@ -37,14 +37,11 @@ M:3:00pm – 5:00pm; W:12:00pm - 1:30pm; R:3:00pm – 3:30pm + after class time 
 
 * Working screens from the project through discussion in Zoom: (Insert Screenshots et al.)
 ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/1.png) <br>
-
 ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/2.png) <br>
-
 ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/3.png)
 
 * API Call:
 ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/weatherForcastAPIcall.PNG) <br>
-
 ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/placeFinderAPICall.PNG)
 
 * Route:
