@@ -36,14 +36,14 @@ Student Portal Gu-Roo (Based on the word Guru) – Stores projects and plans ide
 M:3:00pm – 5:00pm; W:12:00pm - 1:30pm; R:3:00pm – 3:30pm + after class time discussions on different dates.
 
 * Working screens from the project through discussion in Zoom: (Insert Screenshots et al.)
-![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/1.png)
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/1.png) <br>
 
-![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/2.png)
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/2.png) <br>
 
 ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/3.png)
 
 * API Call:
-![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/weatherForcastAPIcall.PNG)
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/weatherForcastAPIcall.PNG) <br>
 
 ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/placeFinderAPICall.PNG)
 
@@ -54,7 +54,7 @@ M:3:00pm – 5:00pm; W:12:00pm - 1:30pm; R:3:00pm – 3:30pm + after class time 
 ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/routing.PNG)
 
 * Services:
-![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/service1.PNG)
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/service1.PNG) <br>
 
 ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/service2.PNG)
 
@@ -81,7 +81,7 @@ Output:<br>
 ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/UserProfile.PNG)
 
 <strong>8. Weather Forecast:: </strong>
-![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/WeatherForecast.PNG)
+![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/WeatherForecast.PNG) <br>
 
 <br> ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/WebProject/images/WeatherForecast_output.PNG)
 
