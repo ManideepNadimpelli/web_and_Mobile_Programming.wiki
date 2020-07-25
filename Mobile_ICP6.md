@@ -11,13 +11,12 @@ In this, I have learned how to use speech-to-text API.
 ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/Mobile_ICP6/images/OP_1.png)
 * Once you tell your name . <br>
 ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/Mobile_ICP6/images/OP_2.png)
-
-* playing the audio. <br>
+* If you ask for the time it will time. <br>
 ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/Mobile_ICP6/images/OP_3.png)
 
-* Employee details are updated. <br>
+* If the user asks for any medical assistance it will reply with some medicine. <br>
 ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/Mobile_ICP6/images/OP_4.png)
 
-* Deleting the Employee Details. <br>
+* Thank you message. <br>
 ![](https://github.com/ManideepNadimpelli/web_and_Mobile_Programming/blob/master/Mobile_ICP6/images/OP_5.png)
 
