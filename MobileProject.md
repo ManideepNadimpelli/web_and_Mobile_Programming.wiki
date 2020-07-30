@@ -42,20 +42,24 @@ Spin the Bottle (Based on "truth and dare") – The game.
 > 6. Writeup on design and PowerPoint presentations.
 > 7. Review the process of construction (beginning to end).
 
-Screenshots:
-Login page for Spin the Bottle. User can register credentials or log in as per user.
-![](https://github.com/abndnc/CS5590-0003/blob/master/mobileProject/pictures/Picture1.png)
-![](https://github.com/abndnc/CS5590-0003/blob/master/mobileProject/pictures/Picture2.png)
-![](https://github.com/abndnc/CS5590-0003/blob/master/mobileProject/pictures/Picture3.png)
+##Code Review and Output:
+
+* Login page for Spin the Bottle. User can register credentials or log in as per user.
+![](https://github.com/abndnc/CS5590-0003/blob/master/mobileProject/pictures/Picture1.png) <br>
+![](https://github.com/abndnc/CS5590-0003/blob/master/mobileProject/pictures/Picture2.png) <br>
+![](https://github.com/abndnc/CS5590-0003/blob/master/mobileProject/pictures/Picture3.png) <br>
 ![](https://github.com/abndnc/CS5590-0003/blob/master/mobileProject/pictures/Picture4.png)
-Firebase is used for database backend. It also authenticates the login operation.
+
+* Firebase is used for the database backend. It also authenticates the login operation.
 ![](https://github.com/abndnc/CS5590-0003/blob/master/mobileProject/pictures/Picture5.png)
-MainActivity code for the different states of the bottle in the game.
+
+* MainActivity code for the different states of the bottle in the game.
 ![](https://github.com/abndnc/CS5590-0003/blob/master/mobileProject/pictures/Picture7.png)
-Background and button layout for the app.
+
+* Background and button layout for the app.
 ![](https://github.com/abndnc/CS5590-0003/blob/master/mobileProject/pictures/Picture6.png)
-PokiAPI and YugiOhAPI are used for the app.
-![](https://github.com/abndnc/CS5590-0003/blob/master/mobileProject/pictures/Picture8.png)	
+* PokiAPI and YugiOhAPI are used for the app.
+![](https://github.com/abndnc/CS5590-0003/blob/master/mobileProject/pictures/Picture8.png) <br>
 ![](https://github.com/abndnc/CS5590-0003/blob/master/mobileProject/pictures/Picture10.png)
 
 ## References
