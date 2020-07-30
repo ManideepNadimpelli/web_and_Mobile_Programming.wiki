@@ -25,22 +25,22 @@ Spin the Bottle (Based on "truth and dare") – The game.
 * A fun application that allows us to showcase a mobile application while utilizing Firebase, external APIs, and referencing tools from ICPs from the class.
 ## Group Work
 ### Manideep:
-* Code design and database implementation, group review
+> Code design and database implementation, group review
 ### Daylan:
-* External API implementation, group review
+> External API implementation, group review
 ### Anh:
-* PowerPoint and group review 	
+> PowerPoint and group review 	
 ### SangJin:
-* Project report and GitHub and Wiki writeup, group review
+> Project report and GitHub and Wiki writeup, group review
 
 ## Workflow: 
-> 1. Brainstorm ideas on the app.
-> 2. Review segment for group members.
-> 3. Create a database and choose APIs.
-> 4. Reflect on API usage and adjust to more suited ones.
-> 5. Finish the implementation of code + review it.
-> 6. Writeup on design and PowerPoint presentations.
-> 7. Review the process of construction (beginning to end).
+1. Brainstorm ideas on the app.
+2. Review segment for group members.
+3. Create a database and choose APIs.
+4. Reflect on API usage and adjust to more suited ones.
+5. Finish the implementation of code + review it.
+6. Writeup on design and PowerPoint presentations.
+7. Review the process of construction (beginning to end).
 
 ##Code Review and Output:
 
