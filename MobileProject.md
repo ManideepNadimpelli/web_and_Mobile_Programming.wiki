@@ -12,18 +12,25 @@ Spin the Bottle (Based on "truth and dare") – The game.
    class Id: 26
 
 ## Motivations 
-* Create a demo that illustrates the requirements of the project in a fun design while demonstrating usage of layout design, hardware components, and activities. 
+Create a demo that illustrates the requirements of the project in a fun design while demonstrating usage of layout design, hardware components, and activities.
+ 
 ## Significance
-* Application of elements throughout the semester and group-oriented goals to share the design of the project. 
+Application of elements throughout the semester and group-oriented goals to share the design of the project. 
+
 ## Objectives 
-* Create a reusable application for entertainment that uses APIs and Database tools – is not restrictive – viz. user friendly.
+Create a reusable application for entertainment that uses APIs and Database tools – is not restrictive – viz. user friendly.
+
 ## Features
-* Login interface, bottle spin(game interface).
+Login interface, bottle spin(game interface).
+
 ## Approaches
-* Boilerplate for code. Firebase and Database implementation. API handling for the code.
+Boilerplate for code. Firebase and Database implementation. API handling for the code.
+
 ## Reasoning
-* A fun application that allows us to showcase a mobile application while utilizing Firebase, external APIs, and referencing tools from ICPs from the class.
+A fun application that allows us to showcase a mobile application while utilizing Firebase, external APIs, and referencing tools from ICPs from the class.
+
 ## Group Work
+
 ### Manideep:
 > Code design and database implementation, group review
 ### Daylan:
@@ -42,7 +49,7 @@ Spin the Bottle (Based on "truth and dare") – The game.
 6. Writeup on design and PowerPoint presentations.
 7. Review the process of construction (beginning to end).
 
-##Code Review and Output:
+## Code Review and Output:
 
 * Login page for Spin the Bottle. User can register credentials or log in as per user.
 ![](https://github.com/abndnc/CS5590-0003/blob/master/mobileProject/pictures/Picture1.png) <br>
